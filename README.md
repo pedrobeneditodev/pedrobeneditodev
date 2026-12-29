@@ -1,4 +1,4 @@
-Pedro Benedito
+# Pedro Benedito
 
 Web Designer · Desenvolvedor Web
 
@@ -8,11 +8,11 @@ Sou desenvolvedor web com foco na criação de sites que ajudam pequenos negóci
 
 Meu trabalho combina design, desenvolvimento e estratégia, sempre priorizando simplicidade, desempenho, acessibilidade e uma boa experiência para o usuário.
 
-🌐 "pedrobenedito.dev" (https://pedrobenedito.dev)
+🌐 [pedrobenedito.dev](https://pedrobenedito.dev)
 
 ---
 
-Sobre mim
+## Sobre mim
 
 - 🎨 Interesse em design de interfaces e experiências digitais.
 - 💻 Desenvolvimento de sites modernos, responsivos e otimizados.
@@ -20,9 +20,9 @@ Sobre mim
 - 🧩 Valorizo código organizado, arquitetura consistente e soluções simples.
 - 🚀 Sempre explorando novas tecnologias e aprimorando minhas práticas de desenvolvimento.
 
-Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
-Desenvolvimento
+#### Desenvolvimento
 
 - Astro
 - Next.js
@@ -30,20 +30,20 @@ Desenvolvimento
 - TypeScript
 - JavaScript
 
-Estilização e interface
+#### Estilização e interface
 
 - Tailwind CSS
 - CSS
 - HTML
 
-Ferramentas e infraestrutura
+#### Ferramentas e infraestrutura
 
 - Git
 - GitHub
 - Cloudflare
 - Node.js
 
-Princípios de desenvolvimento
+### Princípios de desenvolvimento
 
 - Simplicidade: menos complexidade, mais clareza.
 - Desempenho: aplicações rápidas e eficientes.
@@ -51,13 +51,13 @@ Princípios de desenvolvimento
 - Manutenibilidade: código organizado e fácil de evoluir.
 - Experiência: tecnologia a serviço das pessoas.
 
-Vamos conversar?
+## Vamos conversar?
 
 Estou aberto a trocar ideias, compartilhar experiências e explorar oportunidades de colaboração.
 
-- 🌐 "Portfólio" (https://pedrobenedito.dev)
-- 💼 "LinkedIn" (https://www.linkedin.com/in/pedrobenedito)
-- 📸 "Instagram" (https://www.instagram.com/pedrobenedito.dev)
+- 🌐 [Portfólio](https://pedrobenedito.dev)
+- 💼 [LinkedIn](https://www.linkedin.com/in/pedrobenedito)
+- 📸 [Instagram](https://www.instagram.com/pedrobenedito.dev)
 
 ---
 
